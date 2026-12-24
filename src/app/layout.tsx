@@ -5,7 +5,6 @@ import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { Inter as FontSans } from "next/font/google";
-// @ts-expect-error This stylesheet is imported for its global side effects.
 import "./globals.css";
 import { Analytics } from '@vercel/analytics/next';
 
