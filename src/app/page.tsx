@@ -65,7 +65,9 @@ export default function Page() {
                 altText={work.company}
                 title={work.company}
                 subtitle={work.title}
+                location={work.location}
                 href={work.href}
+                openInNewTab
                 badges={work.badges}
                 period={`${work.start} - ${work.end ?? "Present"}`}
                 description={work.description}

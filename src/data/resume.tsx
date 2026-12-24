@@ -5,30 +5,33 @@ export const DATA = {
   name: "Anish Kalbhor",
   initials: "AK",
   url: "https://anishvkalbhor.me",
-  location: "Mumbai, India",
-  locationLink: "https://www.google.com/maps/place/mumbai",
+  location: "Bengaluru, India",
+  locationLink: "https://www.google.com/maps/place/bengaluru",
   description:
-    "AI & Full-Stack Engineer specializing in scalable systems, real-time applications, and intelligent software.",
+    "Backend Engineer based in Bengaluru, India working on portfolio management systems in fintech, with a focus on APIs, databases, and applied AI.",
   summary:
-    "Final-year **Information Technology** student with under a year of professional experience and a strong track record in **hackathons** and **rapid prototyping**. I build **AI-powered** and **full-stack applications**, including real-time systems and scalable web platforms using **FastAPI, Next.js, and TypeScript**. Passionate about solving real-world problems through efficient **system design and practical AI implementation.**",
+    "**Backend Engineer** at **Aris Investing** and an **Information Technology** graduate with a strong track record in **hackathons**. I work on **query performance**, **APIs**, and **serverless infrastructure** using **Node.js, MySQL, and AWS**, and build **AI-powered applications** with **FastAPI, Next.js, and TypeScript**. I enjoy solving real-world problems through careful **system design and practical AI implementation.**",
   avatarUrl: "/me.jpg",
   skills: [
     "TypeScript",
     "JavaScript",
     "Python",
-    "Next.js",
-    "React",
+    "SQL",
     "Node.js",
     "FastAPI",
-    "MongoDB",
+    "REST APIs",
+    "MySQL",
     "PostgreSQL",
-    "WebSockets",
+    "MongoDB",
+    "AWS",
+    "Serverless Framework",
     "Docker",
     "CI/CD",
+    "Next.js",
+    "React",
     "RAG",
     "LLMs",
     "Vector Search",
-    "Machine Learning",
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -58,6 +61,13 @@ export const DATA = {
 
         navbar: true,
       },
+      X: {
+        name: "X.com",
+        url: "https://x.com/KalbhorAni14950",
+        icon: Icons.x,
+
+        navbar: true,
+      },
       Resume: {
         name: "Resume",
         url: "https://anishvkalbhor-resume.vercel.app",
@@ -69,23 +79,35 @@ export const DATA = {
 
   work: [
     {
+      company: "Aris Investing LLC",
+      href: "https://arisinvesting.com/",
+      badges: [],
+      location: "Bengaluru, India",
+      title: "Backend Engineer",
+      logoUrl: "/arisinvestinglogo.png",
+      start: "Jun 2026",
+      end: "Present",
+      description:
+        "Cut portfolio holdings query time from 25s to 9s at production scale (330+ accounts, ~325K taxlot rows) through EXPLAIN ANALYZE profiling and query restructuring. Built a bulk trade validation API that simulates CSV BUY/SELL batches with netting, multi-lot cascade, and AUTO/LIFO/FIFO/HIFO allocation. Consolidated per-function IAM policies into a shared, least-privilege Lambda role, reducing the stack's resource count by ~50%.",
+    },
+    {
       company: "Lumovate Intelligence",
       href: "https://www.lumovateintelligence.com/",
       badges: [],
       location: "Remote",
-      title: "Software Engineer Intern",
+      title: "Software Engineering Intern",
       logoUrl: "/lumovate.png",
       start: "May 2025",
       end: "Aug 2025",
       description:
-        "Worked as a Software Engineer Intern at Lumovate Intelligence, where I built a full-stack social platform using Next.js, TypeScript, Tailwind CSS, and MongoDB, delivering real-time interactions and improving user engagement. Developed a secure authentication and onboarding system using Clerk with modular multi-step flows, validation, and reusable components to enhance user experience and reduce drop-offs. Designed scalable backend architecture, including efficient MongoDB schemas for managing user profiles, interests, and preferences, and integrated a map-based location feature to enable dynamic, location-aware functionality.",
+        "Built Mingle, a full-stack social application with Next.js, TypeScript, Node.js, and MongoDB, shipping real-time chat over WebSockets and a matchmaking flow from schema design to production. Designed a resumable multi-step onboarding and authentication flow with Clerk, increasing user engagement by 20%. Engineered REST APIs with Express.js and Mongoose, with indexing for read-heavy queries and location-aware matching.",
     },
   ],
   education: [
     {
       school: "St. Francis Institute of Technology",
       href: "https://www.sfit.ac.in/",
-      degree: "B.E in Information Technology",
+      degree: "B.E in Information Technology (CGPA: 8.52)",
       logoUrl: "/sfit.png",
       start: "2022",
       end: "2026",
@@ -95,21 +117,30 @@ export const DATA = {
     {
       title: "Quickserve",
       href: "https://github.com/anishvkalbhor/QuickServe",
-      dates: "June 2025 - May 2026",
+      dates: "June 2025 - Present",
       active: false,
       description:
-        "QuickServe is an AI-powered, voice-first ordering system for restaurant workflows. It combines speech recognition, NLU intent/entity parsing, response generation, cart/session persistence, and payment flow support in one stack.",
+        "A multilingual, voice-first ordering system for quick-service restaurants. It runs a real-time ASR → NLU → RAG → LLM pipeline over WebSockets with sub-second response latency. Fine-tuning Whisper-Large-v2 with LoRA reduced word error rate from 26.34% to 12.39%.",
       technologies: [
         "Python",
         "FastAPI",
         "Next.js",
         "Typescript",
         "MongoDB",
+        "WebSockets",
+        "Whisper",
+        "LoRA",
         "Rasa NLU",
+        "RAG",
         "LLMs",
         "TTS & STT"
       ],
       links: [
+        {
+          type: "Website",
+          href: "https://quickserve-mu.vercel.app",
+          icon: <Icons.globe className="size-3" />,
+        },
         {
           type: "Source",
           href: "https://github.com/anishvkalbhor/QuickServe",
@@ -150,18 +181,20 @@ export const DATA = {
     {
       title: "PCOS Detect",
       href: "https://github.com/anishvkalbhor/PCOS",
-      dates: "April 2023 - September 2023",
+      dates: "January 2026 - Present",
       active: false,
       description:
-        "PCOS Detect is an end-to-end AI-powered clinical decision support system designed to assess Polycystic Ovary Syndrome (PCOS)",
+        "A multimodal AI diagnostic system that fuses tabular risk inference and ultrasound classification into a unified PCOS risk score, reaching 81.38% overall accuracy (86% ROC-AUC and recall on ultrasound screening). Includes Grad-CAM explainability and per-user risk tracking.",
       technologies: [
         "Next.js",
         "Typescript",
         "SQLite",
         "Python",
         "FastAPI",
+        "PyTorch",
+        "CatBoost",
+        "EfficientNet-B0",
         "JWT Authentication",
-        "Machine Learning",
       ],
       links: [
         {
@@ -179,7 +212,7 @@ export const DATA = {
       dates: "November 2025",
       active: false,
       description:
-        "DevPress is a modern, full-stack blogging application built to demonstrate a clean, type-safe, and scalable architecture.It allows users to create, read, edit, and delete blog posts, manage categories, upload images, and search for content - all through a seamless and responsive interface.",
+        "DevPress is a modern, full-stack blogging application built to demonstrate a clean, type-safe, and scalable architecture. It allows users to create, read, edit, and delete blog posts, manage categories, upload images, and search for content - all through a seamless and responsive interface.",
       technologies: [
         "Next.js",
         "Typescript",
@@ -242,11 +275,9 @@ export const DATA = {
       dates: "April 2026",
       location: "Mumbai, India",
       description:
-      "Presented Quickserve at Prakalp, an inter-college level competition in organized by Computer department St. Francis Institute of Technology, and secured 2nd prize among 50+ teams for our innovative AI-powered voice-first ordering system designed to revolutionize restaurant workflows.",
+        "Presented Quickserve at Prakalp, an inter-college competition organized by the Computer Department of St. Francis Institute of Technology, and secured 2nd prize among 50+ teams for our AI-powered voice-first ordering system for restaurant workflows.",
       image:
-      "/sfit.png",
-      win: "Best Data Hack",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2018/white.svg",
+        "/sfit.png",
       links: [
         {
           title: "Certificate",
@@ -260,7 +291,7 @@ export const DATA = {
       dates: "March 2026",
       location: "Mumbai, India",
       description:
-        "Presented Quickserve at Colloquium, a college level competition in organized by Information Technology department St. Francis Institute of Technology, and secured 3rd prize among 100+ teams for our innovative AI-powered voice-first ordering system designed to revolutionize restaurant workflows.",
+        "Presented Quickserve at Colloquium, a college-level competition organized by the Information Technology Department of St. Francis Institute of Technology, and secured 3rd prize among 100+ teams for our AI-powered voice-first ordering system for restaurant workflows.",
       image:
         "/sfit.png",
       links: [
@@ -289,7 +320,7 @@ export const DATA = {
       ],
     },
     {
-      title: "Crakathon (IIT Bombay) - (4th place)",
+      title: "Crakathon (IIT Bombay) - (3rd Runner up)",
       dates: "January 2026",
       location: "Mumbai, India",
       description:
